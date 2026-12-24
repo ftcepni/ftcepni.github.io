@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patiora Petshop | Çekmeköy</title>
+<meta name="description" content="Patiora Petshop, Çekmeköy Mehmet Akif Mahallesi. Kedi, köpek, kuş ve balık için mama, kum ve bakım ürünleri. Siparişinizi WhatsApp'tan verin.">
+<meta name="theme-color" content="#16302a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetStore",
+  "name": "Patiora Petshop",
+  "telephone": "+905317198318",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Mehmet Akif Mah., Necip Fazıl Kısakürek Cd. Kanarya Apartmanı No:11/B",
+    "addressLocality": "Çekmeköy",
+    "addressRegion": "İstanbul",
+    "postalCode": "34782",
+    "addressCountry": "TR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 41.0208345, "longitude": 29.186271 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "20:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "19:00" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.3.58-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.1.2-.15.32-.29.5-.15.17-.31.38-.44.51-.15.15-.3.3-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.46.29.15.47.12.64-.07.17-.2.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.71-.17 1.39z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 21s-7-7.4-7-12a7 7 0 0 1 14 0c0 4.6-7 12-7 12z"/><circle cx="12" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-kedi" viewBox="0 0 48 48"><path d="M12 20 L13 8 L20 15 H28 L35 8 L36 20 C38 24 38 29 35 33 C32 38 28 40 24 40 C20 40 16 38 13 33 C10 29 10 24 12 20 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="19" cy="26" r="1.4" fill="currentColor"/><circle cx="29" cy="26" r="1.4" fill="currentColor"/><path d="M22.5 30.5 L24 32 L25.5 30.5 M24 32 V34" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-kopek" viewBox="0 0 48 48"><path d="M16 14 C18 10 30 10 32 14 C35 19 35 30 31 35 C28 39 20 39 17 35 C13 30 13 19 16 14 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 14 C11 13 8 18 9 25 C10 29 13 28 14.5 25 M32 14 C37 13 40 18 39 25 C38 29 35 28 33.5 25" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="23" r="1.4" fill="currentColor"/><circle cx="28" cy="23" r="1.4" fill="currentColor"/><ellipse cx="24" cy="30" rx="2.6" ry="1.9" fill="currentColor"/></symbol>
+    <symbol id="i-kus" viewBox="0 0 48 48"><path d="M30 12 C25 12 22 16 22 21 C16 22 11 27 9 34 C16 33 21 34 25 36 C31 38 36 33 36 26 V19 L41 17 L36 14 C35 13 33 12 30 12 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="31" cy="17.5" r="1.3" fill="currentColor"/><path d="M18 28 C22 27 26 28 28 31" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-balik" viewBox="0 0 48 48"><path d="M8 24 C13 15 24 13 32 19 L40 13 V35 L32 29 C24 35 13 33 8 24 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="16" cy="22.5" r="1.4" fill="currentColor"/><path d="M22 18 C24 22 24 26 22 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-kemirgen" viewBox="0 0 48 48"><path d="M10 31 C10 22 17 15 26 15 C34 15 40 21 40 28 C40 34 35 37 28 37 H15 C12 37 10 35 10 31 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="15.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="25" r="1.4" fill="currentColor"/><path d="M11 29 H8 M11 31.5 L8.5 33" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<div class="util">
+  <div class="wrap">
+    <div class="util-left">
+      <span class="status" id="door-sign"><b id="sign-state">Patiora Petshop</b><span id="sign-note">Hafta içi 09:30 – 20:30</span></span>
+      <span class="util-hide">Mehmet Akif Mah., Çekmeköy</span>
+    </div>
+    <a class="util-hide" href="tel:+905317198318">0531 719 83 18</a>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#ust" aria-label="Patiora Petshop ana sayfa">
+      <span class="brand-name">Patiora</span>
+      <span class="brand-sub">Petshop · Çekmeköy</span>
+    </a>
+    <nav class="nav" aria-label="Sayfa bölümleri">
+      <a href="#urunler">Ürünler</a>
+      <a href="#danisma">Mama danışmanlığı</a>
+      <a href="#siparis">Sipariş</a>
+      <a href="#saatler">Mağaza</a>
+    </nav>
+    <a class="btn btn-wa btn-small" href="https://wa.me/905317198318?text=Merhaba%2C%20Patiora%20Petshop%27tan%20bilgi%20almak%20istiyorum.">
+      <svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp
+    </a>
+  </div>
+</header>
+
+<main id="ust">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Çekmeköy · Mehmet Akif Mahallesi</p>
+        <h1>Evcil dostunuz için <em>doğru mama,</em> doğru bakım.</h1>
+        <p class="lede">Kedi, köpek, kuş ve balık için mama, kum ve bakım ürünleri. Ürünleri seçin, siparişinizi WhatsApp'tan gönderin; stok ve fiyatı onaylayıp hazırlayalım.</p>
+        <form class="hero-search" id="hero-search" role="search">
+          <label class="sr" for="hero-q">Ürün ara</label>
+          <svg aria-hidden="true"><use href="#search"/></svg>
+          <input id="hero-q" type="search" placeholder="Ürün veya marka arayın" autocomplete="off">
+          <button class="btn btn-primary" type="submit">Ara</button>
+        </form>
+        <div class="popular"><span>Sık arananlar:</span>
+          <button type="button" data-q="kısır kedi">Kısır kedi maması</button>
+          <button type="button" data-q="yavru köpek">Yavru köpek</button>
+          <button type="button" data-q="kum">Kedi kumu</button>
+          <button type="button" data-q="ödül">Ödül mamaları</button>
+        </div>
+        <div class="cta-row" hidden>
+          <a class="btn btn-primary" href="#urunler">Ürünleri incele</a>
+          <a class="btn btn-line" href="https://maps.app.goo.gl/mdD7SShhFzJs6t2e7"><svg aria-hidden="true"><use href="#pin"/></svg>Mağazaya yol tarifi</a>
+        </div>
+        <div class="facts">
+          <div><strong>1.539</strong><span>ürün çeşidi</span></div>
+          <div><strong>197</strong><span>marka</span></div>
+          <div><strong>7/7</strong><span>gün açık</span></div>
+        </div>
+      </div>
+
+      <div><p class="shelves-title">Dostunuz kim?</p><div class="shelves" aria-label="Kategoriler">
+        <button class="shelf" type="button" data-animal="Kedi">
+          <svg class="shelf-ic" aria-hidden="true"><use href="#i-kedi"/></svg>
+          <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kedi</div></div>
+          <div class="shelf-foot"><span>Mama, kum, ödül ve bakım · 809 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+        </button>
+        <button class="shelf" type="button" data-animal="Köpek">
+          <svg class="shelf-ic" aria-hidden="true"><use href="#i-kopek"/></svg>
+          <div><div class="shelf-label">Kategori</div><div class="shelf-name">Köpek</div></div>
+          <div class="shelf-foot"><span>588 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+        </button>
+        <button class="shelf" type="button" data-animal="Kuş">
+          <svg class="shelf-ic" aria-hidden="true"><use href="#i-kus"/></svg>
+          <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kuş</div></div>
+          <div class="shelf-foot"><span>113 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+        </button>
+        <button class="shelf" type="button" data-animal="Balık">
+          <svg class="shelf-ic" aria-hidden="true"><use href="#i-balik"/></svg>
+          <div><div class="shelf-label">Kategori</div><div class="shelf-name">Balık</div></div>
+          <div class="shelf-foot"><span>24 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+        </button>
+        <button class="shelf" type="button" data-animal="Kemirgen">
+          <svg class="shelf-ic" aria-hidden="true"><use href="#i-kemirgen"/></svg>
+          <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kemirgen</div></div>
+          <div class="shelf-foot"><span>5 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="service">
+    <div class="wrap">
+      <div><b>WhatsApp ile sipariş</b><span>Sepetiniz hazır mesaj olarak gider.</span></div>
+      <div><b>Stok onayı</b><span>Fiyat ve stok size teyit edilir.</span></div>
+      <div><b>Mağazadan teslim</b><span>Hazırlanan siparişi gelip alın.</span></div>
+      <div><b>Uzman tavsiye</b><span>Doğru mamayı birlikte seçelim.</span></div>
+    </div>
+  </div>
+
+  <div class="brands">
+    <div class="wrap">
+      <p>Çalıştığımız markalar</p>
+      <div class="brand-list" id="brand-list"><button type="button" data-brand="Royal Canin">Royal Canin</button><button type="button" data-brand="Purina Pro Plan">Purina Pro Plan</button><button type="button" data-brand="Hill&#x27;s Science Plan">Hill&#x27;s Science Plan</button><button type="button" data-brand="N&amp;D">N&amp;D</button><button type="button" data-brand="Brit Care">Brit Care</button><button type="button" data-brand="Acana">Acana</button><button type="button" data-brand="Reflex Plus">Reflex Plus</button><button type="button" data-brand="Molly">Molly</button><button type="button" data-brand="Anatolian">Anatolian</button><button type="button" data-brand="Luckypaw">Luckypaw</button></div>
+    </div>
+  </div>
+
+  <section class="block featured" id="featured" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">Mağazada hazır</p><h2>Çok satanlar, rafta</h2></div>
+        <p>Bu ürünler rafımızda. Siparişinizi bugün hazırlayabiliriz.</p>
+      </div>
+      <div class="rail" id="featured-list"></div>
+    </div>
+  </section>
+
+  <section class="block consult" id="danisma">
+    <div class="wrap">
+      <div class="consult-box">
+        <div>
+          <p class="kicker">Ücretsiz beslenme danışmanlığı</p>
+          <h2>Hangi mama dostunuza uygun? Birlikte seçelim.</h2>
+          <p>Yaşı, kilosu, kısırlaştırılıp kısırlaştırılmadığı ve hassasiyetlerine göre Royal Canin, N&amp;D, Hill's ve diğer markalardan doğru mamayı önerelim. WhatsApp'tan yazmanız yeterli.</p>
+        </div>
+        <div class="consult-act">
+          <a class="btn btn-primary" href="https://wa.me/905317198318?text=Merhaba%2C%20dostum%20i%C3%A7in%20mama%20%C3%B6nerisi%20almak%20istiyorum.">
+            <svg aria-hidden="true"><use href="#wa"/></svg>Mama önerisi al
+          </a>
+          <span>Yanıt: mağaza saatlerinde</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="urunler">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Ürünler</h2>
+        <p>Aradığınız ürünü bulun, sepete ekleyin. Sipariş WhatsApp üzerinden onaylanır.</p>
+      </div>
+
+      <form class="tools" id="catalog-tools" role="search" novalidate>
+        <div class="search">
+          <label class="sr" for="catalog-search">Ürün ara</label>
+          <svg aria-hidden="true"><use href="#search"/></svg>
+          <input class="field" type="search" id="catalog-search" placeholder="Ürün, marka ya da tür arayın" autocomplete="off">
+        </div>
+        <fieldset style="border:0;margin:0;padding:0;min-width:0">
+          <legend class="sr">Hayvan türü</legend>
+          <div class="tabs" id="catalog-animals">
+            <input type="radio" name="animal" id="animal-all" value="" checked><label for="animal-all">Tümü</label>
+            <input type="radio" name="animal" id="animal-kedi" value="Kedi"><label for="animal-kedi">Kedi</label>
+            <input type="radio" name="animal" id="animal-kopek" value="Köpek"><label for="animal-kopek">Köpek</label>
+            <input type="radio" name="animal" id="animal-kus" value="Kuş"><label for="animal-kus">Kuş</label>
+            <input type="radio" name="animal" id="animal-balik" value="Balık"><label for="animal-balik">Balık</label>
+            <input type="radio" name="animal" id="animal-kemirgen" value="Kemirgen"><label for="animal-kemirgen">Kemirgen</label>
+          </div>
+        </fieldset>
+        <div class="tools-row">
+          <div>
+            <label class="sr" for="catalog-cat">Ürün grubu</label>
+            <select class="field" id="catalog-cat"><option value="">Tüm ürün grupları</option></select>
+          </div>
+          <div>
+            <label class="sr" for="catalog-brand">Marka</label>
+            <select class="field" id="catalog-brand"><option value="">Tüm markalar</option></select>
+          </div>
+          <div>
+            <label class="sr" for="catalog-sort">Sıralama</label>
+            <select class="field" id="catalog-sort">
+              <option value="onerilen">Önerilen</option>
+              <option value="artan">Fiyat: düşükten yükseğe</option>
+              <option value="azalan">Fiyat: yüksekten düşüğe</option>
+              <option value="ad">Ada göre (A-Z)</option>
+            </select>
+          </div>
+        </div>
+      </form>
+      <div class="tools-meta">
+        <span><strong id="catalog-count">1.539</strong> ürün</span>
+        <label class="check" for="catalog-stock"><input type="checkbox" id="catalog-stock">Sadece stoktakiler</label>
+      </div>
+
+      <div class="grid" id="catalog-list" aria-live="polite"></div>
+      <div class="empty" id="catalog-empty" hidden>
+        <p>Bu aramaya uyan ürün bulunamadı. Aradığınız ürünü sipariş notuna yazın, sizin için bakalım.</p>
+        <button class="btn btn-line btn-small" type="button" id="catalog-reset">Filtreleri temizle</button>
+      </div>
+      <div class="more-row"><button class="btn btn-line" type="button" id="catalog-more">Daha fazla göster</button></div>
+      <p class="fineprint">Ürün listesi 13 Kasım 2026 tarihlidir. Fiyat ve stok, siparişiniz WhatsApp'ta onaylanınca kesinleşir.</p>
+    </div>
+  </section>
+
+  <section class="block order" id="siparis">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Sipariş</h2>
+        <p>Siparişiniz WhatsApp üzerinden iletilir. Bu sayfada ödeme alınmaz.</p>
+      </div>
+      <div class="order-grid">
+        <div>
+          <ol class="steps">
+            <li><div><h3>Ürünleri seçin</h3><p>Listeden sepete ekleyin, adetleri ayarlayın.</p></div></li>
+            <li><div><h3>WhatsApp'tan gönderin</h3><p>Sipariş mesajınız hazırlanır, göndermeniz yeterli.</p></div></li>
+            <li><div><h3>Onayı bekleyin</h3><p>Stok ve fiyatı teyit edip siparişinizi hazırlarız.</p></div></li>
+          </ol>
+          <p class="note-box">Sorunuz mu var? <a href="tel:+905317198318">0531 719 83 18</a> numarasından bize ulaşın.</p>
+        </div>
+
+        <form class="panel" id="order-form" novalidate>
+          <p class="panel-title">Sepetiniz</p>
+          <div>
+            <div class="lines" id="cart-lines"></div>
+            <p class="cart-empty" id="cart-empty">Sepetiniz boş. <a href="#urunler">Ürünlere göz atın</a>.</p>
+          </div>
+          <div class="total" id="cart-total-row" hidden>
+            <span id="cart-summary">0 ürün</span>
+            <strong id="cart-total">0,00 ₺</strong>
+          </div>
+          <div>
+            <label class="lbl" for="order-name">Adınız</label>
+            <input class="field" type="text" id="order-name" autocomplete="name" placeholder="İsteğe bağlı">
+          </div>
+          <fieldset>
+            <legend class="lbl">Teslimat</legend>
+            <div class="seg">
+              <input type="radio" name="teslim" id="teslim-magaza" value="magaza" checked><label for="teslim-magaza">Mağazadan alacağım</label>
+              <input type="radio" name="teslim" id="teslim-adres" value="adres"><label for="teslim-adres">Adrese teslimat</label>
+            </div>
+          </fieldset>
+          <div id="order-address-row" hidden>
+            <label class="lbl" for="order-address">Adres</label>
+            <textarea class="field" id="order-address" autocomplete="street-address" placeholder="Mahalle, sokak, bina ve daire"></textarea>
+          </div>
+          <div>
+            <label class="lbl" for="order-note">Not</label>
+            <textarea class="field" id="order-note" placeholder="Listede bulamadığınız ürün ya da eklemek istediğiniz not"></textarea>
+          </div>
+          <details class="preview">
+            <summary>Gönderilecek mesajı görüntüle</summary>
+            <pre id="order-preview">Merhaba, Patiora Petshop'tan bilgi almak istiyorum.</pre>
+          </details>
+          <div class="form-actions">
+            <a class="btn btn-wa" id="order-send" href="https://wa.me/905317198318?text=Merhaba%2C%20Patiora%20Petshop%27tan%20bilgi%20almak%20istiyorum.">
+              <svg aria-hidden="true"><use href="#wa"/></svg>Siparişi WhatsApp'tan gönder
+            </a>
+            <button class="btn btn-line" type="button" id="order-copy">Mesajı kopyala</button>
+          </div>
+          <button class="link-btn" type="button" id="cart-clear" hidden>Sepeti boşalt</button>
+          <p class="copy-note" id="order-copy-note" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tips" id="ipuclari">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="kicker">Pati Sırları</p><h2>Bakım ve beslenme ipuçları</h2></div>
+        <p>Irk tanıtımları, beslenme ve bakım üzerine kısa videolar.</p>
+      </div>
+      <div class="tip-grid">
+        <a class="tip" href="https://www.youtube.com/@patiorapatisirlari"><span class="tip-tag">YouTube</span><h3>Patiora | Pati Sırları</h3><p>Kedi ve köpek ırkları, sağlık ve bakım üzerine kısa videolar.</p><span class="tip-link">Kanala git →</span></a>
+        <a class="tip" href="https://www.instagram.com/patiorapetshop"><span class="tip-tag">Instagram</span><h3>@patiorapetshop</h3><p>Yeni gelen ürünler, mağazadan kareler ve haftalık ipuçları.</p><span class="tip-link">Takip et →</span></a>
+        <a class="tip" href="https://wa.me/905317198318"><span class="tip-tag">WhatsApp</span><h3>Sorunuzu sorun</h3><p>Mama, kum ya da bakım ürünü seçiminde aklınıza takılanı yazın.</p><span class="tip-link">Yazışmaya başla →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="saatler">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Mağazamız</h2>
+        <p>Haftanın yedi günü açığız. Ürünleri yerinde görmek ve danışmak için uğrayın.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="card">
+          <h3>Çalışma saatleri</h3>
+          <table class="hours">
+            <tbody>
+              <tr data-day="1"><th scope="row">Pazartesi</th><td>09:30 – 20:30</td></tr>
+              <tr data-day="2"><th scope="row">Salı</th><td>09:30 – 20:30</td></tr>
+              <tr data-day="3"><th scope="row">Çarşamba</th><td>09:30 – 20:30</td></tr>
+              <tr data-day="4"><th scope="row">Perşembe</th><td>09:30 – 20:30</td></tr>
+              <tr data-day="5"><th scope="row">Cuma</th><td>09:30 – 20:30</td></tr>
+              <tr data-day="6"><th scope="row">Cumartesi</th><td>09:30 – 20:00</td></tr>
+              <tr data-day="0"><th scope="row">Pazar</th><td>12:00 – 19:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" id="iletisim">
+          <h3>Adres ve iletişim</h3>
+          <p class="addr">Mehmet Akif Mah., Necip Fazıl Kısakürek Cd. Kanarya Apartmanı No: 11/B</p>
+          <p class="addr-meta">34782 Çekmeköy / İstanbul</p>
+          <ul class="contact-list">
+            <li><span>Telefon</span><a href="tel:+905317198318">0531 719 83 18</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/905317198318">0531 719 83 18</a></li>
+          </ul>
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/mdD7SShhFzJs6t2e7"><svg aria-hidden="true"><use href="#pin"/></svg>Haritada aç</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="brand-name">Patiora</span>
+      <p style="margin-top:12px;max-width:320px">Çekmeköy'de kedi, köpek, kuş ve balık için mama, kum ve bakım ürünleri.</p>
+    </div>
+    <div>
+      <h4>Adres</h4>
+      <p>Necip Fazıl Kısakürek Cd. No: 11/B</p>
+      <p>Mehmet Akif Mah., Çekmeköy / İstanbul</p>
+    </div>
+    <div>
+      <h4>İletişim</h4>
+      <p><a href="tel:+905317198318">0531 719 83 18</a></p>
+      <p><a href="https://wa.me/905317198318">WhatsApp ile yazın</a></p>
+    </div>
+    <p class="copyright">© 2026 Patiora Petshop</p>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartbar" hidden>
+  <div class="wrap">
+    <div class="cartbar-info"><span id="cartbar-count">Sepet</span><strong id="cartbar-total">0,00 ₺</strong></div>
+    <a class="btn btn-small" href="#siparis">Siparişe geç</a>
+  </div>
+</div>
+
+<script id="catalog-data" type="application/json">{"cats":[],"brands":[],"items":[]}</script>
+<script>
+window.__boot = function () {
+  "use strict";
+  var PHONE = "905317198318";
+  var PAGE = 24;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- Live open/closed door sign, in Istanbul time ---------- */
+  var HOURS = { 0: [720, 1140], 1: [570, 1230], 2: [570, 1230], 3: [570, 1230], 4: [570, 1230], 5: [570, 1230], 6: [570, 1200] };
+  var DAY_INDEX = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  function hhmm(m) { return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"); }
+  function updateSign() {
+    try {
+      var parts = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Istanbul", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(new Date());
+      var get = function (t) { return parts.filter(function (p) { return p.type === t; })[0].value; };
+      var day = DAY_INDEX[get("weekday")];
+      var now = parseInt(get("hour"), 10) * 60 + parseInt(get("minute"), 10);
+      if (day === undefined || isNaN(now)) return;
+      var today = HOURS[day];
+      var sign = $("door-sign");
+      if (now >= today[0] && now < today[1]) {
+        sign.dataset.state = "open";
+        $("sign-state").textContent = "Şu an açık";
+        $("sign-note").textContent = "· Bugün " + hhmm(today[1]) + "'a kadar";
+      } else {
+        sign.dataset.state = "closed";
+        $("sign-state").textContent = "Şu an kapalı";
+        $("sign-note").textContent = now < today[0]
+          ? "· Bugün " + hhmm(today[0]) + "'da açılıyor"
+          : "· Yarın " + hhmm(HOURS[(day + 1) % 7][0]) + "'da açılıyor";
+      }
+      var rows = document.querySelectorAll(".hours tr");
+      for (var i = 0; i < rows.length; i++) {
+        rows[i].classList.toggle("today", rows[i].getAttribute("data-day") === String(day));
+      }
+    } catch (e) { /* static hours stay visible */ }
+  }
+  updateSign();
+  setInterval(updateSign, 60000);
+
+  /* ---------- Catalog data ---------- */
+  function norm(s) {
+    return String(s).toLocaleLowerCase("tr")
+      .replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g").replace(/ü/g, "u")
+      .replace(/ö/g, "o").replace(/ç/g, "c").replace(/â/g, "a").replace(/î/g, "i").replace(/û/g, "u");
+  }
+  var DATA = { cats: [], brands: [], items: [] };
+  try { DATA = JSON.parse($("catalog-data").textContent); } catch (e) { /* empty catalog */ }
+  var BY_ID = {};
+  var ITEMS = DATA.items.map(function (r) {
+    var cat = DATA.cats[r[3]] || ["Diğer", "Diğer"];
+    var p = {
+      id: String(r[0]), name: r[1], brand: DATA.brands[r[2]] || "", animal: cat[0], sub: cat[1],
+      cat: cat[0] + "|" + cat[1], kurus: Math.round(r[4] * 100), stock: r[5] === 1
+    };
+    p.key = norm(p.name + " " + p.brand + " " + p.sub);
+    BY_ID[p.id] = p;
+    return p;
+  });
+  var collator = new Intl.Collator("tr");
+  var money = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var whole = new Intl.NumberFormat("tr-TR");
+  function tl(kurus) { return money.format(kurus / 100); }
+
+  /* ---------- State ---------- */
+  var state = { q: "", animal: "", cat: "", brand: "", stockOnly: false, sort: "onerilen", shown: PAGE };
+  var cart = [];            // [[id, qty], ...] in the order items were added
+  var form = { name: "", teslim: "magaza", address: "", note: "" };
+  var STORE = "patiora-sepet-v1";
+
+  function qtyOf(id) { for (var i = 0; i < cart.length; i++) if (cart[i][0] === id) return cart[i][1]; return 0; }
+  function setQty(id, q) {
+    q = Math.max(0, Math.min(99, q));
+    for (var i = 0; i < cart.length; i++) {
+      if (cart[i][0] === id) { if (q === 0) cart.splice(i, 1); else cart[i][1] = q; return; }
+    }
+    if (q > 0) cart.push([id, q]);
+  }
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(cart)); } catch (e) { /* storage unavailable */ } }
+  function cleanCart(raw) {
+    var out = [];
+    if (!Array.isArray(raw)) return out;
+    raw.forEach(function (row) {
+      if (!Array.isArray(row)) return;
+      var id = String(row[0]), q = parseInt(row[1], 10);
+      if (BY_ID[id] && q > 0) out.push([id, Math.min(99, q)]);
+    });
+    return out;
+  }
+
+  /* ---------- Catalog rendering ---------- */
+  var list = $("catalog-list");
+  function filtered() {
+    var words = norm(state.q).split(/\s+/).filter(Boolean);
+    var out = ITEMS.filter(function (p) {
+      if (state.animal && p.animal !== state.animal) return false;
+      if (state.cat && p.cat !== state.cat) return false;
+      if (state.brand && p.brand !== state.brand) return false;
+      if (state.stockOnly && !p.stock) return false;
+      for (var i = 0; i < words.length; i++) if (p.key.indexOf(words[i]) < 0) return false;
+      return true;
+    });
+    var byName = function (a, b) { return collator.compare(a.name, b.name); };
+    if (state.sort === "artan") out.sort(function (a, b) { return a.kurus - b.kurus || byName(a, b); });
+    else if (state.sort === "azalan") out.sort(function (a, b) { return b.kurus - a.kurus || byName(a, b); });
+    else if (state.sort === "ad") out.sort(byName);
+    else out.sort(function (a, b) { return (b.stock - a.stock) || byName(a, b); });
+    return out;
+  }
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  function stepper(id, q, label) {
+    var box = el("div", "stepper");
+    var minus = el("button", "", "−"); minus.type = "button"; minus.dataset.act = "dec"; minus.setAttribute("aria-label", label + " adedini azalt");
+    var out = el("output", "", String(q));
+    var plus = el("button", "", "+"); plus.type = "button"; plus.dataset.act = "inc"; plus.setAttribute("aria-label", label + " adedini artır");
+    box.appendChild(minus); box.appendChild(out); box.appendChild(plus);
+    return box;
+  }
+  function fillAct(holder, p) {
+    holder.textContent = "";
+    var q = qtyOf(p.id);
+    if (q > 0) holder.appendChild(stepper(p.id, q, p.name));
+    else {
+      var b = el("button", "add", "Sepete ekle"); b.type = "button"; b.dataset.act = "inc";
+      b.setAttribute("aria-label", p.name + " sepete ekle");
+      holder.appendChild(b);
+    }
+  }
+  var TONES = ["#d9e3d5", "#ead9c6", "#d3dde6", "#e9d3cc", "#e2e0c8", "#ddd6e6", "#cfe1dc", "#efe3cb", "#d8d8d2", "#e6d9de"];
+  var KIND_TONE = { "Kedi": "#ffd9c7", "Köpek": "#cfe6fb", "Kuş": "#fff0b3", "Balık": "#c9f0ea", "Kemirgen": "#e7dcff" };
+  var KIND_INK = { "Kedi": "#a63d12", "Köpek": "#1d5a92", "Kuş": "#8a6400", "Balık": "#0f6b5e", "Kemirgen": "#5b3fa6" };
+  function tone(b) { var h = 0; for (var i = 0; i < b.length; i++) h = (h * 31 + b.charCodeAt(i)) >>> 0; return TONES[h % TONES.length]; }
+  function weightOf(n) { var m = /(\d+(?:[.,]\d+)?)\s?(kg|gr|g|ml|lt|l)\b/i.exec(n); return m ? m[1] + " " + m[2].toLowerCase().replace("gr", "g").replace("lt", "l") : ""; }
+  function card(p) {
+    var a = el("article", "prod"); a.dataset.id = p.id;
+    var media = el("div", "prod-media"); media.style.setProperty("--tone", KIND_TONE[p.animal] || tone(p.brand)); media.style.setProperty("--tone-ink", KIND_INK[p.animal] || "#16302a");
+    media.appendChild(el("span", "prod-mono", p.brand));
+    var w = weightOf(p.name); if (w) media.appendChild(el("span", "prod-weight", w));
+    media.appendChild(el("span", "prod-kind", p.animal));
+    a.appendChild(media);
+    var top = el("div", "prod-top");
+    top.appendChild(el("span", "prod-brand", p.brand));
+    top.appendChild(el("span", p.stock ? "badge in" : "badge", p.stock ? "Stokta" : "Stok sorunuz"));
+    var mid = el("div");
+    mid.appendChild(el("h3", "prod-name", p.name));
+    mid.appendChild(el("p", "prod-sub", p.sub));
+    var bottom = el("div", "prod-bottom");
+    bottom.appendChild(el("span", "price", tl(p.kurus) + " ₺"));
+    var act = el("div", "prod-act"); fillAct(act, p); bottom.appendChild(act);
+    a.appendChild(top); a.appendChild(mid); a.appendChild(bottom);
+    return a;
+  }
+  function renderList() {
+    var arr = filtered();
+    $("catalog-count").textContent = whole.format(arr.length);
+    list.textContent = "";
+    var frag = document.createDocumentFragment();
+    arr.slice(0, state.shown).forEach(function (p) { frag.appendChild(card(p)); });
+    list.appendChild(frag);
+    $("catalog-empty").hidden = arr.length > 0;
+    var rest = arr.length - state.shown;
+    $("catalog-more").hidden = rest <= 0;
+    if (rest > 0) $("catalog-more").textContent = "Daha fazla göster (" + whole.format(rest) + " ürün daha)";
+  }
+  function fillCats() {
+    var sel = $("catalog-cat");
+    sel.textContent = "";
+    sel.appendChild(new Option("Tüm ürün grupları", ""));
+    var counts = {};
+    ITEMS.forEach(function (p) { counts[p.cat] = (counts[p.cat] || 0) + 1; });
+    var groups = {};
+    Object.keys(counts).forEach(function (c) {
+      var parts = c.split("|");
+      if (state.animal && parts[0] !== state.animal) return;
+      (groups[parts[0]] = groups[parts[0]] || []).push([c, parts[1]]);
+    });
+    ["Kedi", "Köpek", "Kuş", "Balık", "Kemirgen", "Diğer"].forEach(function (animal) {
+      if (!groups[animal]) return;
+      var target = sel;
+      if (!state.animal) { target = document.createElement("optgroup"); target.label = animal; sel.appendChild(target); }
+      groups[animal].sort(function (a, b) { return collator.compare(a[1], b[1]); }).forEach(function (g) {
+        target.appendChild(new Option(g[1] + " (" + counts[g[0]] + ")", g[0]));
+      });
+    });
+    sel.value = state.cat;
+    if (sel.value !== state.cat) { state.cat = ""; sel.value = ""; }
+  }
+  function fillBrands() {
+    var sel = $("catalog-brand");
+    var counts = {};
+    ITEMS.forEach(function (p) { counts[p.brand] = (counts[p.brand] || 0) + 1; });
+    Object.keys(counts).sort(collator.compare).forEach(function (b) {
+      sel.appendChild(new Option(b + " (" + counts[b] + ")", b));
+    });
+  }
+  function syncControls() {
+    $("catalog-search").value = state.q;
+    $("catalog-stock").checked = state.stockOnly;
+    $("catalog-sort").value = state.sort;
+    $("catalog-brand").value = state.brand;
+    var radios = document.querySelectorAll('input[name="animal"]');
+    for (var i = 0; i < radios.length; i++) radios[i].checked = radios[i].value === state.animal;
+    fillCats();
+  }
+
+  /* ---------- Cart rendering and WhatsApp message ---------- */
+  function totals() {
+    var sum = 0, qty = 0;
+    cart.forEach(function (row) { var p = BY_ID[row[0]]; if (p) { sum += p.kurus * row[1]; qty += row[1]; } });
+    return { sum: sum, qty: qty, kinds: cart.length };
+  }
+  function message() {
+    var t = totals();
+    var lines = [];
+    if (t.kinds) {
+      lines.push("Merhaba, Patiora Petshop'tan sipariş vermek istiyorum.", "");
+      cart.forEach(function (row, i) {
+        var p = BY_ID[row[0]];
+        lines.push((i + 1) + ") " + row[1] + " x " + p.name + " = " + tl(p.kurus * row[1]) + " TL");
+      });
+      lines.push("", "Toplam: " + tl(t.sum) + " TL (" + t.kinds + " ürün, " + t.qty + " adet)");
+    } else {
+      lines.push("Merhaba, Patiora Petshop'tan bilgi almak istiyorum.");
+    }
+    var extra = [];
+    if (form.name.trim()) extra.push("Ad: " + form.name.trim());
+    if (t.kinds) extra.push("Teslim: " + (form.teslim === "adres" ? "Adrese teslimat mümkün mü?" : "Mağazadan alacağım."));
+    if (form.teslim === "adres" && form.address.trim()) extra.push("Adres: " + form.address.trim());
+    if (form.note.trim()) extra.push("Not: " + form.note.trim());
+    if (extra.length) { lines.push(""); lines = lines.concat(extra); }
+    if (t.kinds) lines.push("", "Stok ve fiyatı onaylar mısınız?");
+    return lines.join("\n");
+  }
+  function cartLine(row) {
+    var p = BY_ID[row[0]];
+    var line = el("div", "line"); line.dataset.id = p.id;
+    var name = el("div", "line-name", p.name);
+    name.appendChild(el("small", "", "Birim " + tl(p.kurus) + " ₺" + (p.stock ? "" : " · stok sorulacak")));
+    var total = el("div", "line-total", tl(p.kurus * row[1]) + " ₺");
+    var ctl = el("div", "line-ctl");
+    ctl.appendChild(stepper(p.id, row[1], p.name));
+    var rm = el("button", "link-btn", "Kaldır"); rm.type = "button"; rm.dataset.act = "remove";
+    rm.setAttribute("aria-label", p.name + " sepetten kaldır");
+    ctl.appendChild(rm);
+    line.appendChild(name); line.appendChild(total); line.appendChild(ctl);
+    return line;
+  }
+  function renderCart() {
+    var t = totals();
+    var box = $("cart-lines");
+    box.textContent = "";
+    cart.forEach(function (row) { box.appendChild(cartLine(row)); });
+    $("cart-empty").hidden = t.kinds > 0;
+    $("cart-total-row").hidden = t.kinds === 0;
+    $("cart-clear").hidden = t.kinds === 0;
+    $("cart-summary").textContent = t.kinds + " ürün, " + t.qty + " adet";
+    $("cart-total").textContent = tl(t.sum) + " ₺";
+    $("cartbar").hidden = t.kinds === 0;
+    document.body.classList.toggle("has-cart", t.kinds > 0);
+    $("cartbar-count").textContent = "Sepet: " + t.qty + " adet";
+    $("cartbar-total").textContent = tl(t.sum) + " ₺";
+    resetClear();
+    renderMessage();
+  }
+  function renderMessage() {
+    var text = message();
+    $("order-preview").textContent = text;
+    $("order-send").href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text);
+    $("order-copy-note").textContent = "";
+  }
+  function changeQty(id, delta, absolute) {
+    if (!BY_ID[id]) return;
+    setQty(id, absolute !== undefined ? absolute : qtyOf(id) + delta);
+    save();
+    var cards = document.querySelectorAll(".prod");
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].dataset.id === id) fillAct(cards[i].querySelector(".prod-act"), BY_ID[id]);
+    }
+    renderCart();
+  }
+  function onQtyClick(e) {
+    var btn = e.target.closest("[data-act]");
+    if (!btn) return;
+    var holder = btn.closest("[data-id]");
+    if (!holder) return;
+    var id = holder.dataset.id, act = btn.dataset.act;
+    if (act === "inc") changeQty(id, 1);
+    else if (act === "dec") changeQty(id, -1);
+    else if (act === "remove") changeQty(id, 0, 0);
+  }
+  list.addEventListener("click", onQtyClick);
+  $("featured-list").addEventListener("click", onQtyClick);
+  $("cart-lines").addEventListener("click", onQtyClick);
+
+  /* Clear cart: two taps, no browser dialog */
+  var clearArmed = false, clearTimer = null;
+  function resetClear() { clearArmed = false; clearTimeout(clearTimer); $("cart-clear").textContent = "Sepeti boşalt"; }
+  $("cart-clear").addEventListener("click", function () {
+    if (!clearArmed) {
+      clearArmed = true;
+      $("cart-clear").textContent = "Emin misiniz? Boşaltmak için tekrar dokunun";
+      clearTimer = setTimeout(resetClear, 4000);
+      return;
+    }
+    cart = []; save(); renderList(); renderCart();
+  });
+
+  /* ---------- Controls ---------- */
+  var tools = $("catalog-tools");
+  tools.addEventListener("submit", function (e) { e.preventDefault(); });
+  function onTools() {
+    var animal = (tools.querySelector('input[name="animal"]:checked') || {}).value || "";
+    if (animal !== state.animal) { state.animal = animal; state.cat = ""; fillCats(); }
+    else state.cat = $("catalog-cat").value;
+    state.q = $("catalog-search").value;
+    state.brand = $("catalog-brand").value;
+    state.sort = $("catalog-sort").value;
+    state.shown = PAGE;
+    renderList();
+  }
+  tools.addEventListener("input", onTools);
+  tools.addEventListener("change", onTools);
+  $("catalog-stock").addEventListener("change", function () {
+    state.stockOnly = $("catalog-stock").checked; state.shown = PAGE; renderList();
+  });
+  $("catalog-more").addEventListener("click", function () { state.shown += PAGE * 2; renderList(); });
+  $("catalog-reset").addEventListener("click", function () {
+    state.q = ""; state.animal = ""; state.cat = ""; state.brand = ""; state.stockOnly = false; state.shown = PAGE;
+    syncControls(); renderList();
+  });
+
+  var orderForm = $("order-form");
+  orderForm.addEventListener("submit", function (e) { e.preventDefault(); });
+  function onOrder() {
+    form.name = $("order-name").value;
+    form.teslim = (orderForm.querySelector('input[name="teslim"]:checked') || {}).value || "magaza";
+    form.address = $("order-address").value;
+    form.note = $("order-note").value;
+    $("order-address-row").hidden = form.teslim !== "adres";
+    renderMessage();
+  }
+  orderForm.addEventListener("input", onOrder);
+  orderForm.addEventListener("change", onOrder);
+  $("order-copy").addEventListener("click", function () {
+    var text = message();
+    var fail = function () { $("order-copy-note").textContent = "Kopyalanamadı. \"Gönderilecek mesajı gör\" bölümünden seçip kopyalayın."; };
+    try {
+      navigator.clipboard.writeText(text).then(function () {
+        $("order-copy-note").textContent = "Mesaj kopyalandı. WhatsApp'ta 0531 719 83 18 numarasına yapıştırabilirsiniz.";
+      }, fail);
+    } catch (e) { fail(); }
+  });
+
+  /* ---------- Start ---------- */
+  function start(saved) {
+    saved = saved || {};
+    var stored = null;
+    if (saved.cart) stored = saved.cart;
+    else { try { stored = JSON.parse(localStorage.getItem(STORE) || "[]"); } catch (e) { stored = []; } }
+    cart = cleanCart(stored);
+    if (saved.state) Object.keys(state).forEach(function (k) { if (saved.state[k] !== undefined) state[k] = saved.state[k]; });
+    if (saved.form) {
+      Object.keys(form).forEach(function (k) { if (typeof saved.form[k] === "string") form[k] = saved.form[k]; });
+      $("order-name").value = form.name; $("order-address").value = form.address; $("order-note").value = form.note;
+      $(form.teslim === "adres" ? "teslim-adres" : "teslim-magaza").checked = true;
+      $("order-address-row").hidden = form.teslim !== "adres";
+    }
+    fillBrands();
+    var feat = ITEMS.filter(function (p) { return p.stock; }).sort(function (a, b) { return b.kurus - a.kurus; }).slice(0, 12);
+    var ff = $("featured-list"); ff.textContent = "";
+    feat.forEach(function (p) { ff.appendChild(card(p)); });
+    $("featured").hidden = feat.length === 0;
+    syncControls();
+    renderList();
+    renderCart();
+  }
+  var hot = window.claude && window.claude.hot;
+  if (hot && hot.snapshot) hot.snapshot(function () { return { cart: cart, state: state, form: form }; });
+  if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+};
+</script>
+
+<script>
+(function () {
+  function go(fn) { fn(); var t = document.getElementById("urunler"); if (t) t.scrollIntoView({ behavior: "smooth" }); }
+  var tools = document.getElementById("catalog-tools");
+  document.querySelectorAll(".shelf[data-animal]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      go(function () {
+        var r = tools.querySelector('input[name="animal"][value="' + b.dataset.animal + '"]');
+        if (r) { r.checked = true; r.dispatchEvent(new Event("change", { bubbles: true })); }
+      });
+    });
+  });
+  document.querySelectorAll("#brand-list button[data-brand]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      go(function () {
+        var s = document.getElementById("catalog-brand");
+        s.value = b.dataset.brand; s.dispatchEvent(new Event("change", { bubbles: true }));
+      });
+    });
+  });
+  var hs = document.getElementById("hero-search");
+  function search(q) { go(function () { var f = document.getElementById("catalog-search"); f.value = q; f.dispatchEvent(new Event("input", { bubbles: true })); }); }
+  hs.addEventListener("submit", function (e) { e.preventDefault(); search(document.getElementById("hero-q").value); });
+  document.querySelectorAll(".popular button[data-q]").forEach(function (b) { b.addEventListener("click", function () { search(b.dataset.q); }); });
+})();
+</script>
+<script>
+(function () {
+  var parts = [1, 2, 3].map(function (n) { return fetch("data/" + n + ".json?v=20261224").then(function (r) { return r.json(); }); });
+  Promise.all(parts).then(function (ps) {
+    var d = { cats: ps[0].cats, brands: ps[0].brands, items: [] };
+    ps.forEach(function (p) { d.items = d.items.concat(p.items); });
+    document.getElementById("catalog-data").textContent = JSON.stringify(d);
+    window.__boot();
+  }).catch(function () { window.__boot(); });
+})();
+</script>
+</body>
+</html>
