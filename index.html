@@ -31,7 +31,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261225">
 </head>
 <body>
 
@@ -101,8 +101,8 @@
           <a class="btn btn-line" href="https://maps.app.goo.gl/mdD7SShhFzJs6t2e7"><svg aria-hidden="true"><use href="#pin"/></svg>Mağazaya yol tarifi</a>
         </div>
         <div class="facts">
-          <div><strong>1.539</strong><span>ürün çeşidi</span></div>
-          <div><strong>197</strong><span>marka</span></div>
+          <div><strong>1.462</strong><span>ürün çeşidi</span></div>
+          <div><strong>180</strong><span>marka</span></div>
           <div><strong>7/7</strong><span>gün açık</span></div>
         </div>
       </div>
@@ -111,27 +111,27 @@
         <button class="shelf" type="button" data-animal="Kedi">
           <svg class="shelf-ic" aria-hidden="true"><use href="#i-kedi"/></svg>
           <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kedi</div></div>
-          <div class="shelf-foot"><span>Mama, kum, ödül ve bakım · 809 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <div class="shelf-foot"><span>Mama, kum, ödül ve bakım · 753 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
         </button>
         <button class="shelf" type="button" data-animal="Köpek">
           <svg class="shelf-ic" aria-hidden="true"><use href="#i-kopek"/></svg>
           <div><div class="shelf-label">Kategori</div><div class="shelf-name">Köpek</div></div>
-          <div class="shelf-foot"><span>588 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <div class="shelf-foot"><span>578 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
         </button>
         <button class="shelf" type="button" data-animal="Kuş">
           <svg class="shelf-ic" aria-hidden="true"><use href="#i-kus"/></svg>
           <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kuş</div></div>
-          <div class="shelf-foot"><span>113 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <div class="shelf-foot"><span>107 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
         </button>
         <button class="shelf" type="button" data-animal="Balık">
           <svg class="shelf-ic" aria-hidden="true"><use href="#i-balik"/></svg>
           <div><div class="shelf-label">Kategori</div><div class="shelf-name">Balık</div></div>
-          <div class="shelf-foot"><span>24 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <div class="shelf-foot"><span>20 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
         </button>
         <button class="shelf" type="button" data-animal="Kemirgen">
           <svg class="shelf-ic" aria-hidden="true"><use href="#i-kemirgen"/></svg>
           <div><div class="shelf-label">Kategori</div><div class="shelf-name">Kemirgen</div></div>
-          <div class="shelf-foot"><span>5 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <div class="shelf-foot"><span>4 ürün</span><svg class="shelf-arrow" aria-hidden="true"><use href="#arrow"/></svg></div>
         </button>
       </div>
     </div>
@@ -226,7 +226,7 @@
         </div>
       </form>
       <div class="tools-meta">
-        <span><strong id="catalog-count">1.539</strong> ürün</span>
+        <span><strong id="catalog-count">1.462</strong> ürün</span>
         <label class="check" for="catalog-stock"><input type="checkbox" id="catalog-stock">Sadece stoktakiler</label>
       </div>
 
@@ -236,7 +236,7 @@
         <button class="btn btn-line btn-small" type="button" id="catalog-reset">Filtreleri temizle</button>
       </div>
       <div class="more-row"><button class="btn btn-line" type="button" id="catalog-more">Daha fazla göster</button></div>
-      <p class="fineprint">Ürün listesi 13 Kasım 2026 tarihlidir. Fiyat ve stok, siparişiniz WhatsApp'ta onaylanınca kesinleşir.</p>
+      <p class="fineprint">Ürün listesi 25 Aralık 2026 tarihlidir. Fiyat ve stok, siparişiniz WhatsApp'ta onaylanınca kesinleşir.</p>
     </div>
   </section>
 
@@ -766,7 +766,7 @@ window.__boot = function () {
   var hot = window.claude && window.claude.hot;
   if (hot && hot.snapshot) hot.snapshot(function () { return { cart: cart, state: state, form: form }; });
   if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
-};
+}};
 </script>
 
 <script>
@@ -797,7 +797,7 @@ window.__boot = function () {
 </script>
 <script>
 (function () {
-  var parts = [1, 2, 3].map(function (n) { return fetch("data/" + n + ".json?v=20261224").then(function (r) { return r.json(); }); });
+  var parts = [1, 2, 3].map(function (n) { return fetch("data/" + n + ".json?v=20261225").then(function (r) { return r.json(); }); });
   Promise.all(parts).then(function (ps) {
     var d = { cats: ps[0].cats, brands: ps[0].brands, items: [] };
     ps.forEach(function (p) { d.items = d.items.concat(p.items); });
